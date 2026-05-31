@@ -1,0 +1,15 @@
+{
+  "variants": [
+    {
+      "name": "baseline_s5",
+      "description": "Phase 0 baseline: full LLM, samples_per_skeleton=5, all defaults, before quality sprint.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 5,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5
+      }
+    }
+  ]
+}

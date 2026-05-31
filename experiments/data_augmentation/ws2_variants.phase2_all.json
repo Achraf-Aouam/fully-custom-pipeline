@@ -1,0 +1,20 @@
+{
+  "variants": [
+    {
+      "name": "all_improvements_s10",
+      "description": "All Phase 1-4 improvements enabled: realism, layout perturbation, entity bundles, no fallback leak.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 10,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5,
+        "llm_max_workers": 4,
+        "render_surface_forms": true,
+        "per_occurrence_variation": true,
+        "apply_layout_perturbation": true,
+        "layout_perturbation_intensity": 0.3
+      }
+    }
+  ]
+}

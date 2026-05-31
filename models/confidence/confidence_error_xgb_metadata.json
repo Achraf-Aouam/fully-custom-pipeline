@@ -1,0 +1,25 @@
+{
+  "feature_columns": [
+    "min_p",
+    "min_prob_delta",
+    "avg_p_seq",
+    "avg_logprob_seq",
+    "avg_logprob_value",
+    "avg_p_structure",
+    "max_top2",
+    "avg_p_value",
+    "valid_json"
+  ],
+  "best_params": {
+    "learning_rate": 0.01,
+    "max_depth": 3,
+    "n_estimators": 200,
+    "scale_pos_weight": 2,
+    "subsample": 0.7
+  },
+  "model_file": "confidence_error_xgb_model.ubj",
+  "average_precision": 0.9654364470115985,
+  "n_samples": 156,
+  "n_incorrect": 86,
+  "n_correct": 70
+}

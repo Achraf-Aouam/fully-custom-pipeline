@@ -1,0 +1,22 @@
+You are classifying placeholders from a document template into generation tiers for synthetic data generation.
+
+Available tiers:
+- hardcoded: structured values generatable by Python (dates, phones, emails, codes, amounts, numbers)
+- bag_of_words: semantically rich values where a generated list is enough (organizations, names, locations, products)
+- code_gen: linked or constrained groups requiring Python logic (arithmetic relationships, temporal constraints)
+- passthrough: fields that should keep their canonical values
+
+Placeholders to classify:
+{{PLACEHOLDERS}}
+
+For each placeholder, respond with a JSON object mapping placeholder name to tier.
+Example:
+```json
+{
+  "invoice_date": "hardcoded",
+  "company_name": "bag_of_words",
+  "total_ht": "code_gen"
+}
+```
+
+Only return the JSON object.

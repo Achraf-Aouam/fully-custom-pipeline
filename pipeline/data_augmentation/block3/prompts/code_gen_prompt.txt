@@ -1,0 +1,34 @@
+Generate Python code that produces linked/constrained placeholder values for a document template.
+
+Linked placeholders:
+{{PLACEHOLDERS}}
+
+Global rules/constraints:
+{{GLOBAL_RULES}}
+
+Requirements:
+1. Write a function called `generate()` that returns a dictionary mapping placeholder names to generated values
+2. The function must respect all rules and constraints between placeholders
+3. Use only: random, datetime, string, math, re modules
+4. Generate {{N_SAMPLES}} diverse samples when called repeatedly
+5. Values must be realistic for Moroccan business documents
+
+Example structure:
+```python
+import random
+
+def generate():
+    base = random.randint(1000, 50000)
+    tax_rate = random.choice([0.07, 0.10, 0.14, 0.20])
+    tax = round(base * tax_rate, 2)
+    total = round(base + tax, 2)
+    return {
+        "total_ht": f"{base:.2f}",
+        "tva_amount": f"{tax:.2f}",
+        "total_ttc": f"{total:.2f}",
+    }
+
+values = [generate() for _ in range(20)]
+```
+
+Only return the Python code block.

@@ -1,0 +1,4 @@
+[xgboost_labeling]
+# Probability cutoff used to label predictions as "error".
+# Valid range: 0.0 to 1.0
+error_threshold = 0.4353

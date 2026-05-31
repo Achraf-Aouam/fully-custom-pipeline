@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "augmented_dataset_summary.v1",
+  "type": "object",
+  "required": [
+    "dataset_version_id",
+    "dataset_role",
+    "source_system",
+    "target_schema_version",
+    "row_count",
+    "quarantined_count",
+    "created_at"
+  ],
+  "properties": {
+    "dataset_version_id": { "type": "string" },
+    "dataset_role": { "type": "string" },
+    "source_system": { "type": "string" },
+    "source_run_id": { "type": ["string", "null"] },
+    "target_schema_version": { "type": "string" },
+    "row_count": { "type": "integer", "minimum": 0 },
+    "quarantined_count": { "type": "integer", "minimum": 0 },
+    "created_at": { "type": "string" },
+    "bundle_artifact": {
+      "type": ["object", "null"],
+      "required": ["artifact_id", "storage_uri", "sha256"]
+    }
+  }
+}

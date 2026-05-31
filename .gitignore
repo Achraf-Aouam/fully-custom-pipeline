@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+myvenv/
+.venv/
+
+# Editors / OS
+.vscode/
+.claude/
+
+# Secrets (never commit real credentials; use .env.example as the template)
+.env
+
+# Pipeline runtime inputs/outputs
+output/
+input/uploads/
+cache/
+artifacts/
+experiments/data_augmentation/datasets/
+experiments/manual_confidence/results*
+experiments/*.pdf
+
+# Large model weights — bring your own (see README "Prerequisites")
+*.zip
+*.pth
+*.onnx
+*.bin
+*.gguf
+# ...but keep the small exported layout weight that ships with the repo
+!doclayout_yolo_fp32.bin
+
+# Misc
+node_modules/
+temp.md
+debug.log

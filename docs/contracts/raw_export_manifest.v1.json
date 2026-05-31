@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "raw_export_manifest.v1",
+  "type": "object",
+  "required": [
+    "snapshot_id",
+    "export_kind",
+    "status",
+    "row_schema_version",
+    "filters",
+    "row_count",
+    "created_at"
+  ],
+  "properties": {
+    "snapshot_id": { "type": "string" },
+    "export_kind": { "const": "RAW_REAL_DOCS" },
+    "status": { "type": "string" },
+    "row_schema_version": { "const": "raw_dataset_row.v1" },
+    "filters": { "type": "object" },
+    "row_count": { "type": "integer", "minimum": 0 },
+    "created_by": { "type": ["string", "null"] },
+    "created_at": { "type": "string" },
+    "completed_at": { "type": ["string", "null"] }
+  }
+}

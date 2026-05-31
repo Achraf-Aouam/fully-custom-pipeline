@@ -1,0 +1,21 @@
+You are analyzing a document template with placeholders. Your task is to find additional non-GT entities that should also be replaced with placeholders to improve privacy and enable synthetic data generation.
+
+The template already has these GT (ground truth) placeholders — do NOT touch these: {{GT_KEYS}}
+
+Template text chunk:
+{{CHUNK}}
+
+Find additional entities such as: person names, organizations, locations, products, brands, dates, amounts, codes, phone numbers, email addresses, addresses, or other identifiable values that are NOT already placeholders.
+
+For each entity found, return a JSON array of objects with:
+- "text": the exact text to replace
+- "name": a descriptive placeholder name (snake_case)
+- "type": one of [person_name, organization, location, product, brand, date, amount, code, phone, email, address, numeric, free_text, other]
+- "confidence": 0.0 to 1.0
+- "description": brief description
+- "rules": array of generation rules (empty if none)
+- "reason": why this should be a placeholder
+
+Allowed types: person_name, organization, location, product, brand, date, amount, code, phone, email, address, numeric, free_text, other
+
+Only return the JSON array.

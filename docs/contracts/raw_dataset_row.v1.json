@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "raw_dataset_row.v1",
+  "type": "object",
+  "required": [
+    "row_type",
+    "row_schema_version",
+    "document",
+    "artifacts",
+    "extraction",
+    "supervision",
+    "timestamps"
+  ],
+  "properties": {
+    "row_type": { "const": "raw_real_document" },
+    "row_schema_version": { "const": "raw_dataset_row.v1" },
+    "document": {
+      "type": "object",
+      "required": ["document_id", "job_id", "source_file_name", "source_media_type", "source_sha256"]
+    },
+    "artifacts": { "type": "object" },
+    "extraction": { "type": "object" },
+    "supervision": { "type": "object" },
+    "timestamps": { "type": "object" }
+  }
+}

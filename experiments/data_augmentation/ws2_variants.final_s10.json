@@ -1,0 +1,16 @@
+{
+  "variants": [
+    {
+      "name": "final_s10",
+      "description": "Final quality sprint: all improvements, samples_per_skeleton=10, llm_max_workers=4.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 10,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5,
+        "llm_max_workers": 4
+      }
+    }
+  ]
+}

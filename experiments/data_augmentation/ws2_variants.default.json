@@ -1,0 +1,28 @@
+{
+  "variants": [
+    {
+      "name": "baseline_full_llm",
+      "description": "Default full-LLM baseline on the fixed WS2 subset.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 1,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5
+      }
+    },
+    {
+      "name": "semantic_review_off",
+      "description": "Issue-driven A/B: disable Block 2 semantic review to measure whether it actually helps this subset.",
+      "block1": {},
+      "block2": {
+        "use_cloud_review": false
+      },
+      "block3": {
+        "samples_per_skeleton": 1,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5
+      }
+    }
+  ]
+}

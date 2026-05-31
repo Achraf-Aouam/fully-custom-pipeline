@@ -1,0 +1,35 @@
+{
+  "variants": [
+    {
+      "name": "baseline",
+      "description": "Default full-LLM baseline on the fixed subset.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 5
+      }
+    },
+    {
+      "name": "bow_prompt_b",
+      "description": "Same pipeline, alternate bag-of-words prompt for issue-driven A/B testing.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 5,
+        "bow_prompt_path": "pipeline/data_augmentation/block3/prompts/bag_of_words_prompt.txt"
+      }
+    },
+    {
+      "name": "renderer_plus_noise",
+      "description": "Test whether light surface rendering and OCR noise improve realism without hurting validity.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 5,
+        "render_surface_forms": true,
+        "apply_ocr_noise": true,
+        "ocr_noise_level": 0.015
+      }
+    }
+  ]
+}

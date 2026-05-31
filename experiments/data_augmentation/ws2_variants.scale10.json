@@ -1,0 +1,17 @@
+{
+  "variants": [
+    {
+      "name": "scale_10x",
+      "description": "Scale test: 10 samples per skeleton to validate diversity at volume.",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 10,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5,
+        "per_occurrence_variation": true,
+        "render_surface_forms": true
+      }
+    }
+  ]
+}

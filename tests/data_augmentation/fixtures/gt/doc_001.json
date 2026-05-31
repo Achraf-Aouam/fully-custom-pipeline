@@ -1,0 +1,14 @@
+{
+  "invoice_number": "FAC-2025-00142",
+  "invoice_date": "15/03/2025",
+  "company_name": "SOCIÉTÉ ATLAS INDUSTRIES SARL",
+  "ice_number": "001234567890123",
+  "client_name": "Mohamed BENNANI",
+  "client_phone": "06 12 34 56 78",
+  "client_email": "m.bennani@gmail.com",
+  "total_ht": 8551.50,
+  "tva_rate": "20%",
+  "tva_amount": 1710.30,
+  "total_ttc": 10261.80,
+  "due_date": "15/04/2025"
+}

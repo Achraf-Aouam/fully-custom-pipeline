@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "admin_dataset_status.v1",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "job_status_counts",
+    "supervision_state_counts",
+    "initial_outcome_bucket_counts",
+    "dataset_readiness"
+  ],
+  "properties": {
+    "generated_at": { "type": "string" },
+    "job_status_counts": { "type": "object" },
+    "supervision_state_counts": { "type": "object" },
+    "initial_outcome_bucket_counts": { "type": "object" },
+    "dataset_readiness": { "type": "object" }
+  }
+}

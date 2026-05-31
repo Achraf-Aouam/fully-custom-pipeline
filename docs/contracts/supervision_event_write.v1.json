@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "supervision_event_write.v1",
+  "type": "object",
+  "required": ["applied_state", "actor"],
+  "properties": {
+    "applied_state": { "type": "string" },
+    "actor": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string" },
+        "id": { "type": ["string", "null"] }
+      }
+    },
+    "correction_payload": { "type": ["object", "null"] },
+    "reason_code": { "type": ["string", "null"] },
+    "notes": { "type": ["string", "null"] },
+    "supersedes_event_id": { "type": ["string", "null"] }
+  }
+}

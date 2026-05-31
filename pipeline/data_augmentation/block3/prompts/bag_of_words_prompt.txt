@@ -1,0 +1,21 @@
+Generate a list of {{N_VALUES}} realistic, diverse values for a placeholder in a {{CORPUS_NAME}} document used in Morocco.
+
+Placeholder details:
+- Name: {{NAME}}
+- Type: {{TYPE}}
+- Description: {{DESCRIPTION}}
+- Example value(s): {{EXAMPLES}}
+- Rules: {{RULES}}
+
+Requirements:
+1. Match the FORMAT and STYLE of the examples (length, casing, punctuation, language). If examples are in French, generate in French.
+2. Vary the CONTENT — different companies, products, locations, identifiers — not just superficial character changes.
+3. For organization names: mix SA, SARL, SAS, EURL legal structures. Include both well-known Moroccan companies and plausible fictional ones.
+4. For addresses: use real Moroccan city names, varied street patterns (avenue, boulevard, rue, lotissement, zone industrielle, BP).
+5. Do NOT generate placeholder-like strings (e.g. "SENDER_01"), empty strings, or duplicates.
+6. Values must be directly usable as template fill-ins (no explanations, no numbering).
+
+Respond with a JSON array of string values.
+Example: ["Value One", "Value Two", "Value Three"]
+
+Only return the JSON array.

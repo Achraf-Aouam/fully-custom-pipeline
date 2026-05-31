@@ -1,0 +1,26 @@
+{
+  "detector_type": "rapid",
+  "rapid_model_type": "d4la",
+  "rapid_engine": "openvino",
+  "rapid_model_path": null,
+  "rapid_engine_cfg": {
+    "device": "CPU",
+    "num_threads": 4
+  },
+  "conf_threshold": 0.25,
+  "iou_threshold": 0.45,
+  "merge_text_blocks": true,
+  "text_merge_vertical_threshold": 25,
+  "text_merge_horizontal_overlap": 0.6,
+  "merge_table_blocks": true,
+  "table_merge_vertical_threshold": 35,
+  "table_merge_horizontal_overlap": 0.75,
+  "min_box_area": 100,
+  "min_box_width": 10,
+  "min_box_height": 10,
+  "filter_classes": null,
+  "viz_line_width": 2,
+  "viz_font_size": 12,
+  "viz_save_format": "png",
+  "viz_dpi": 300
+}

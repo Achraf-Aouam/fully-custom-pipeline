@@ -1,0 +1,29 @@
+You are reviewing a document template that contains placeholder tokens ({{name}} format). Your job is to refine and classify the non-GT placeholders for downstream synthetic data generation.
+
+GT (ground truth) placeholders are IMMUTABLE — do NOT rename or remove them: {{GT_KEYS}}
+
+All existing placeholders in this chunk: {{EXISTING_PLACEHOLDERS}}
+
+Template chunk:
+{{CHUNK}}
+
+Your tasks:
+1. Rename poorly-named non-GT placeholders to more descriptive snake_case names
+2. Classify and suggest generation rules for non-GT placeholders
+3. Suggest global rules for linked or constrained placeholders
+
+Constraints:
+- GT placeholders are immutable — never rename them
+- Do not add new PII that is not already present
+- Be conservative — only rename if the current name is genuinely unclear
+
+Respond with a JSON object:
+```json
+{
+  "renames": {"old_name": "new_name", ...},
+  "extra_placeholders": [],
+  "rules": ["rule 1", "rule 2", ...]
+}
+```
+
+Only return the JSON object.

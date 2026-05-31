@@ -1,0 +1,104 @@
+pp_layout_cdla:
+  - table
+  - figure
+  - figure_caption
+  - table_caption
+  - header
+  - footer
+  - reference
+  - equation
+
+pp_layout_publaynet:
+  - text
+  - title
+  - list
+  - table
+  - figure
+
+pp_layout_table:
+  - table
+
+yolov8n_layout_paper:
+  - title
+  - plain text
+  - abandon
+  - figure
+  - figure_caption
+  - table
+  - table_caption
+  - table_footnote
+
+yolov8n_layout_report:
+  - title
+  - figure
+  - plain text
+  - header
+  - page number
+
+yolov8n_layout_publaynet:
+  - text
+  - title
+  - list
+  - table
+  - figure
+
+yolov8n_layout_general6:
+  - text
+  - title
+  - figure
+  - figure_caption
+  - table
+  - table_caption
+
+doclayout_docstructbench:
+  - title
+  - text
+  - abandon
+  - figure
+  - figure_caption
+  - table
+  - table_caption
+  - table_footnote
+  - isolate_formula
+  - formula_caption
+
+doclayout_d4la:
+  - DocTitle
+  - ParaTitle
+  - ParaText
+  - ListText
+  - RegionTitle
+  - Date
+  - LetterHead
+  - LetterDear
+  - LetterSign
+  - Question
+  - OtherText
+  - RegionKV
+  - RegionList
+  - Abstract
+  - Author
+  - TableName
+  - Table
+  - Figure
+  - FigureName
+  - Equation
+  - Reference
+  - Footer
+  - PageHeader
+  - PageFooter
+  - Number
+  - Catalog
+  - PageNumber
+
+doclayout_docsynth:
+  - title
+  - plain text
+  - abandon
+  - figure
+  - figure_caption
+  - table
+  - table_caption
+  - table_footnote
+  - isolate_formula
+  - formula_caption

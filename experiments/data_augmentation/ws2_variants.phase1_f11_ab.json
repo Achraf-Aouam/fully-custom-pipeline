@@ -1,0 +1,32 @@
+{
+  "variants": [
+    {
+      "name": "f11_realism_off",
+      "description": "A/B baseline: realism hooks disabled (pre-F11 behavior).",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 10,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5,
+        "llm_max_workers": 4,
+        "render_surface_forms": false,
+        "per_occurrence_variation": false
+      }
+    },
+    {
+      "name": "f11_realism_on",
+      "description": "A/B test: realism hooks enabled (F11 - surface rendering + per-occurrence variation).",
+      "block1": {},
+      "block2": {},
+      "block3": {
+        "samples_per_skeleton": 10,
+        "bow_max_retries": 2,
+        "bow_retry_backoff_s": 1.5,
+        "llm_max_workers": 4,
+        "render_surface_forms": true,
+        "per_occurrence_variation": true
+      }
+    }
+  ]
+}

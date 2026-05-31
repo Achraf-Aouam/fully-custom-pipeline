@@ -1,0 +1,24 @@
+You are analyzing OCR text to find missing GT (ground truth) key values.
+
+The following GT keys were NOT matched by the automated pipeline in this document chunk. Your task is to find where these values appear in the raw OCR text, even if they have slightly different formatting.
+
+Missing GT keys and their expected values:
+{{MISSING_KEYS}}
+
+Raw OCR text chunk:
+{{CHUNK}}
+
+For each missing key, respond with a JSON object mapping the key name to:
+- "proposed_text": the exact text span from the OCR chunk that matches this GT value (or null if not found)
+- "confidence": your confidence that this is the correct match (0.0 to 1.0)
+- "reason": brief explanation of why you matched (or did not match)
+
+Example response:
+```json
+{
+  "company_name": {"proposed_text": "ACME Corp.", "confidence": 0.85, "reason": "Fuzzy match with OCR noise"},
+  "invoice_date": {"proposed_text": null, "confidence": 0.0, "reason": "Not found in this chunk"}
+}
+```
+
+Only return the JSON object, no extra commentary.
